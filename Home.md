@@ -1,3 +1,3 @@
 Welcome to the inumuta-modules wiki!
 
-o3o
+o3o!
